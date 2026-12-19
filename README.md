@@ -1,5 +1,3 @@
-# autonomous-coding-agent
-A command-line autonomous coding agent that plans, edits files, runs commands and tests inside a project workspace, with approvals and safety guardrails. Built on the Anthropic API.
 # autonomous coding agent /human
 
 A command-line coding agent. Give it a task in plain language and point it at a project folder. It explores the code, edits files, runs commands and tests, and keeps going until the task is finished or it hits a limit you set.
